@@ -1,6 +1,0 @@
-streamlit
-pandas
-plotly
-yfinance
-statsmodels
-scikit-learn
